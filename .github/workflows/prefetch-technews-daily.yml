@@ -1,0 +1,87 @@
+name: Prefetch Daily TechNews Bundle
+
+on:
+  schedule:
+    # Daily 07:17 Asia/Taipei (23:17 UTC) — primary prefetch with >100 min buffer against GitHub cron delays
+    - cron: "17 23 * * *"
+    # Daily 08:13 Asia/Taipei (00:13 UTC) — morning refresh before the 09:00 Asia/Taipei report automation
+    - cron: "13 0 * * *"
+  workflow_dispatch:
+    inputs:
+      hours:
+        description: "Lookback window in hours"
+        required: false
+        default: "24"
+      limit:
+        description: "Number of articles to fetch"
+        required: false
+        default: "10"
+      min_images:
+        description: "Minimum verified Outlook-safe images required"
+        required: false
+        default: "10"
+
+permissions:
+  contents: write
+
+jobs:
+  prefetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Pillow for WebP-to-JPEG Outlook conversion
+        run: python3 -m pip install --quiet Pillow
+      - name: Fetch daily TechNews bundle and Outlook-safe CID images
+        env:
+          HOURS: ${{ inputs.hours || '24' }}
+          LIMIT: ${{ inputs.limit || '10' }}
+          MIN_IMAGES: ${{ inputs.min_images || '10' }}
+        run: |
+          rm -rf /tmp/technews_bundle
+          python3 scripts/fetch_technews_cloud.py \
+            --hours "$HOURS" \
+            --limit "$LIMIT" \
+            --min-images "$MIN_IMAGES" \
+            --no-gh-fallback \
+            --download-dir /tmp/technews_bundle/cid \
+            --out /tmp/technews_bundle/technews.json
+
+          python3 - <<'PY'
+          import importlib.util, json
+          from pathlib import Path
+          spec = importlib.util.spec_from_file_location("ftn", "scripts/fetch_technews_cloud.py")
+          mod = importlib.util.module_from_spec(spec)
+          spec.loader.exec_module(mod)
+          data = json.loads(Path("/tmp/technews_bundle/technews.json").read_text(encoding="utf-8"))
+          snippet = mod.render_html_snippet(data["articles"], use_cid=True)
+          Path("/tmp/technews_bundle/cid_snippet.html").write_text(snippet, encoding="utf-8")
+          PY
+
+          python3 scripts/fetch_technews_cloud.py \
+            --verify-html /tmp/technews_bundle/cid_snippet.html \
+            --require-cid \
+            --cid-dir /tmp/technews_bundle/cid \
+            --min-images "$MIN_IMAGES"
+      - name: Upload workflow artifact bundle
+        uses: actions/upload-artifact@v4
+        with:
+          name: technews-daily-bundle
+          path: /tmp/technews_bundle
+          retention-days: 14
+      - name: Publish orphan technews-cache branch (single commit, zero history bloat)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          WORK=/tmp/cache_repo
+          rm -rf "$WORK" && mkdir -p "$WORK/latest"
+          cp -r /tmp/technews_bundle/* "$WORK/latest/"
+          git -C "$WORK" init -b technews-cache
+          git -C "$WORK" config user.name "github-actions[bot]"
+          git -C "$WORK" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C "$WORK" add -A
+          git -C "$WORK" commit -m "chore: prefetch TechNews daily bundle ($(date -u +%Y-%m-%dT%H:%M:%SZ))"
+          git -C "$WORK" remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git"
+          git -C "$WORK" push --force origin technews-cache
