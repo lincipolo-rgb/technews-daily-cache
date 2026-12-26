@@ -1,0 +1,338 @@
+{
+  "fetched_at_taipei": "2026-12-26 09:00:02 +08:00",
+  "selection_mode": "ai_then_popular",
+  "count": 10,
+  "verified_image_count": 10,
+  "ai_count": 10,
+  "popular_backfill_count": 0,
+  "fallback_count": 0,
+  "articles": [
+    {
+      "title": "研究：與 AI 對話五分鐘，29% 受試者放棄錯誤信念",
+      "url": "https://technews.tw/2026/12/25/just-5-minutes-with-ai-changed-nearly-1-in-3-peoples-minds/",
+      "published_utc": "2026-12-25T09:00:20+00:00",
+      "published_taipei": "2026-12-25 17:00",
+      "categories": [
+        "AI 人工智慧",
+        "科技趣聞",
+        "AI 模型",
+        "AI 聊天機器人",
+        "GPT-4o"
+      ],
+      "snippet": "一項刊登於《PNAS Nexus》的線上實驗發現，與 AI 聊天機器人對話五分鐘後，29% 的受試者放棄原本的 […]",
+      "is_ai": true,
+      "selection_reason": "ai_recent",
+      "og_image": "https://img.technews.tw/wp-content/uploads/2025/08/15143618/Gemini_Generated_Image_gfacqkgfacqkgfac.jpg",
+      "body_images": [],
+      "body_excerpt": "一項刊登於《PNAS Nexus》的線上實驗發現，與 AI 聊天機器人對話五分鐘後，29% 的受試者放棄原本的錯誤信念；當受試者以為對方是人類專家時，說服效果最強。\n與 AI 聊天機器人短暫對話，可能足以讓人重新思考自己相信的事。Natasha Goel 與研究同仁在期刊《PNAS Nexus》發表論文，他們招募 1,730 名美國公民參與線上實驗，請每人花五分鐘討論一項自己抱持、但經研究團隊認定為錯誤的信念。討論主題包括 2020 年美國總統大選存在大規模選舉舞弊，以及核能是危險的能源等說法。\n研究團隊刻意改變受試者對談話對象的認知：一部分人被告知正在與 ChatGPT 對話，其他人則以為對方是該議題的專家，或是另一名與自己意見相左的受試者。實際上，所有人的對話對象都是採用 OpenAI 模型 GPT-4o 的聊天機器人，研究團隊事先指示它說服受試者放棄錯誤信念。\n對話結束後，受試者對原有信念的信心普遍下降，其中 29% 完全改變想法。說服效果最強的情況，出現在受試者以為螢幕另一端是人類專家的時候。儘管每一場對話背後都是同一個 AI 模型，受試者所認知的對方身分仍會影響結果。\n研究團隊認為，這項發現點出以大型語言模型（LLM）查核事實、糾正錯誤資訊的潛在障礙：AI 或許很擅長挑戰錯誤信念，但人們對 AI 本身的信任度偏低，可能限制它發揮作用。有關政治議題的錯誤信念，會妨礙民眾以公民身分做出知情決定，也會加深社會分歧，這項結果因此為對抗政治錯誤資訊提供一種可能的方向。\n（首圖來源：AI 生成）",
+      "primary_image": "https://img.technews.tw/wp-content/uploads/2025/08/15143618/Gemini_Generated_Image_gfacqkgfacqkgfac.jpg",
+      "image_source": "og_image",
+      "image_verified": true,
+      "image_meta": {
+        "ok": true,
+        "status": 200,
+        "content_type": "image/jpeg",
+        "bytes": 229678
+      },
+      "local_image_path": "/tmp/technews_bundle/cid/technews_01.jpg",
+      "cid_name": "technews_01.jpg"
+    },
+    {
+      "title": "韓國海關疑遭 AI 駭客入侵，恐釀約 86 萬人個資外洩",
+      "url": "https://infosecu.technews.tw/2026/12/25/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers/",
+      "published_utc": "2026-12-25T08:10:52+00:00",
+      "published_taipei": "2026-12-25 16:10",
+      "categories": [
+        "網路",
+        "資訊安全",
+        "個資外洩",
+        "海關",
+        "韓國"
+      ],
+      "snippet": "韓國海關當局今天表示，懷疑駭客利用人工智慧（AI）入侵海關線上申報系統，可能導致約 86 萬人的個資外洩。 路 […]",
+      "is_ai": true,
+      "selection_reason": "ai_recent",
+      "og_image": "https://img.technews.tw/wp-content/uploads/2020/12/03112639/hacker-3342696_1280.jpg",
+      "body_images": [],
+      "body_excerpt": "韓國海關當局今天表示，懷疑駭客利用人工智慧（AI）入侵海關線上申報系統，可能導致約 86 萬人的個資外洩。\n路透社報導，韓國關稅廳表示，當局22日偵測到異常存取活動，隨即採取緊急資安措施加以阻斷。目前仍在調查此次事件的確切影響範圍與入侵途徑。\n韓國前鋒日報報導，可能外洩的資料包括使用者姓名、出生日期、護照號碼前3碼、部分海關申報紀錄、同行家屬人數，以及是否為機組人員。韓國關稅廳表示，護照號碼共9碼，最後6碼已經過遮蔽處理。\n韓國線上旅客海關申報網站供入境旅客能預先申報攜帶物品，讓旅客不必在機場填寫紙本表格。旅客可在抵達前或入境時透過網路提交申報資料。\n韓國關稅廳24日召開緊急會議，並成立應變小組，同時計劃通知所有個資可能遭外洩的民眾，並已要求與國家情報院及韓國訊息安全局共同檢查系統。\n韓國關稅廳對引發民眾疑慮致歉，並承諾將盡全力防止類似事件再次發生。\n（譯者：陳昱婷；首圖來源：pixabay）",
+      "primary_image": "https://img.technews.tw/wp-content/uploads/2020/12/03112639/hacker-3342696_1280.jpg",
+      "image_source": "og_image",
+      "image_verified": true,
+      "image_meta": {
+        "ok": true,
+        "status": 200,
+        "content_type": "image/jpeg",
+        "bytes": 144991
+      },
+      "local_image_path": "/tmp/technews_bundle/cid/technews_02.jpg",
+      "cid_name": "technews_02.jpg"
+    },
+    {
+      "title": "只花 300 歐元就取代瑪麗亞·凱莉？德國聖誕市集為省授權費，整條街都播 AI 聖誕歌",
+      "url": "https://technews.tw/2026/12/25/german-christmas-markets-turn-to-ai-carols-to-avoid-licensing-fees/",
+      "published_utc": "2026-12-25T08:00:02+00:00",
+      "published_taipei": "2026-12-25 16:00",
+      "categories": [
+        "數位內容",
+        "數位音樂",
+        "網路",
+        "AI 音樂",
+        "Suno",
+        "德國",
+        "瑪麗亞·凱莉",
+        "聖誕節",
+        "音樂授權費"
+      ],
+      "snippet": "每到 12 月，瑪麗亞·凱莉（Mariah Carey）的經典歌曲〈All I Want for Christ […]",
+      "is_ai": true,
+      "selection_reason": "ai_recent",
+      "og_image": "https://img.technews.tw/wp-content/uploads/2026/12/23110830/Christmas_Christmas-Market.jpg",
+      "body_images": [
+        "https://img.technews.tw/wp-content/uploads/2026/12/23113405/AP26350625297371.jpg"
+      ],
+      "body_excerpt": "每到 12 月，瑪麗亞·凱莉（Mariah Carey）的經典歌曲〈All I Want for Christmas Is You〉總會重新登上音樂排行榜，提醒大家聖誕節又要到了！無論是在百貨公司、街邊咖啡廳，還是熱鬧的聖誕市集，這些熟悉的聖誕歌曲幾乎無所不在。但今年，德國勒沃庫森（Leverkusen）有一座聖誕市集播放的音樂和往年有些不同，無論是帶有管弦樂風格的旋律，還是聽起來像歌手演唱的歌曲，全都是由AI生成。\n市集主辦人表示，使用AI生成的音樂只花了300歐元，相較於原先約8,000歐元的音樂授權費，省下了不少開銷。只是，當業者可以用更低的成本生成音樂，這樣的改變又會對創作者帶來多少影響？\n走進勒沃庫森的Christkindchenmarkt聖誕市集，會發現街道上傳來的音樂似乎帶著熟悉的聖誕氛圍，像是帶有〈Jingle Bells〉風格的旋律、搭配流行樂節奏的「哈利路亞」合唱，也有以煙囪、雪橇鈴聲為題材的鄉村歌曲，但其實這些營造節慶氛圍的音樂，全都是由AI生成的作品。\n據美聯社報導，自11月底以來，這座聖誕市集便持續播放由AI生成的音樂，市集主辦人凱切勒（Axel Kaechele）坦言，一開始他也對這個做法抱持懷疑，因為這些旋律聽起來可能有點像電梯音樂。\n「AI確實帶來了很大的改變。現在，我們能播放更多不同類型的音樂，有些聽起來像是管弦樂團演奏，有些則像是有歌手在演唱，」凱切勒說，\n「甚至有些歌曲聽起來就像瑪麗亞·凱莉會演唱的作品！」\n▲ 聖誕市集主辦人凱切勒。（Source：達志影像）\n不過，為什麼聖誕市集要選擇AI音樂？凱切勒表示，最主要的考量因素就是成本。\n在德國，像是在商店、餐廳等公共場所播放音樂，即使是營造節慶氛圍的背景音樂，通常也需要支付授權費，而這筆費用是由德國音樂演出與作品複製權協會（以下簡稱GEMA協會）負責收取，他們代表作曲家、作詞人和音樂發行商等管理音樂使用權，並將收取的費用分配給相關創作者。\n部分年代久遠的聖誕頌歌已進入著作權的公有領域，播放時不一定需要支付費用；但若使用其他仍受著作權保護的歌曲，則可能需要向相關權利人取得授權並支付費用。\n至於收取多少費用，則會視場地類型、空間大小等條件計算。凱切勒表示，市集上共架設了10個喇叭，每個喇叭每天需支付20歐元（約新台幣705元）；以40天計算的話，整座市集的音樂授權費就高達8,000歐元（約新台幣28.2萬元）。\n相較之下，凱切勒稱他僅花了約300歐元（約新台幣1.05萬元），就從一名巴伐利亞邦（Bayern）的製作人手中取得這些AI音樂，省下了不少費用。\n▲ 凱切勒接受德國《RTL WEST》節目訪問。\n據德國《WDR》報導，除了改播AI音樂，凱切勒也調整了樂團演出的安排，從10天演出縮減至3天，預計能省下超過1.5萬歐元（約新台幣53萬元）。\n那麼，這些省下來的錢又會用在哪",
+      "primary_image": "https://img.technews.tw/wp-content/uploads/2026/12/23113405/AP26350625297371.jpg",
+      "image_source": "body_chart_same_month",
+      "image_verified": true,
+      "image_meta": {
+        "ok": true,
+        "status": 200,
+        "content_type": "image/jpeg",
+        "bytes": 401303
+      },
+      "local_image_path": "/tmp/technews_bundle/cid/technews_03.jpg",
+      "cid_name": "technews_03.jpg"
+    },
+    {
+      "title": "彭博：軟銀子公司暫緩上市，美 5,000 億美元資料中心遇考驗",
+      "url": "https://finance.technews.tw/2026/12/25/masayoshi-sons-500-billion-data-center-bet-tested-by-unit-ipo-pause/",
+      "published_utc": "2026-12-25T07:45:04+00:00",
+      "published_taipei": "2026-12-25 15:45",
+      "categories": [
+        "AI 人工智慧",
+        "公司治理",
+        "財經",
+        "SB Energy",
+        "孫正義",
+        "資料中心",
+        "軟銀"
+      ],
+      "snippet": "知情人士透露，軟銀集團正暫緩子公司 SB Energy Inc. 的上市計畫，這家公司正主導美國俄亥俄州一座耗 […]",
+      "is_ai": true,
+      "selection_reason": "ai_recent",
+      "og_image": "https://img.technews.tw/wp-content/uploads/2026/12/25153549/AP26081088973092.jpg",
+      "body_images": [],
+      "body_excerpt": "知情人士透露，軟銀集團正暫緩子公司 SB Energy Inc. 的上市計畫，這家公司正主導美國俄亥俄州一座耗資 5,000 億美元的資料中心開發案，此舉可能使籌資工作更趨複雜，而此專案正是美國總統川普 AI 基礎建設政策的核心。\n彭博（Bloomberg News）報導，軟銀集團（SoftBank Group Corp.）創辦人孫正義（Masayoshi Son）今年3月與美國商務部長盧特尼克（Howard Lutnick）一同出席這座資料中心的動土典禮，兩人當時皆盛讚，這項全球規模數一數二的人工智慧（AI）基礎建設案，迅速從達成協議邁入實際執行階段。9個月後，融資面卻開始出現裂痕，正威脅這股推進動能。\n輝達（Nvidia）高達1,050億美元的關鍵信用擔保，取決於SB Energy能否籌措資金並完成相關基礎建設；與此同時，軟銀集團本身也面臨借貸成本攀升的壓力。\n部分知情人士表示，孫正義的得力助手正研擬備案，以因應俄亥俄州開發案進度可能落後數年的情況，方案包括擴充馬來西亞的資料中心容量。由於涉及內部研議，這些人士要求匿名。一名公司主管表示，SB Energy希望在市場條件適當時公開上市。這名主管也因談及內部討論而要求匿名。\n熟悉專案融資安排的人士表示，在那之前，輝達提供的擔保為SB Energy開闢一條途徑，使其得以為俄亥俄州資料中心專案發行投資等級債券，並在私募市場募集資金。\n軟銀發言人拒絕就SB Energy的首次公開募股（IPO）計畫，以及位於俄亥俄州派克頓（Piketon）的PORTS-Pike科技園區（PORTS-Pike Technology Campus）進度置評。SB Energy代表表示，公司將分階段籌資及興建，首期工程仍可望依計畫於2028年啟用。\n消息傳出後，軟銀股價跌幅擴大，25日在東京股市早盤下跌3.7%。\n孫正義對這處園區的規劃規模驚人：共計有17棟資料中心大樓，總運算容量達8吉瓦（Gigawatt），並由一座大型天然氣發電廠供電。孫正義表示，這座電廠的發電量將可媲美10座核反應爐。\n這座園區大部分的運算能力預計將供軟銀投資的OpenAI使用。OpenAI已簽下總額4,300億美元的合約，承租俄亥俄州的這些設施，租期長達20年。SB Energy才剛開始營運旗下首座資料中心，這座設施位於德州奧斯汀（Austin），電力容量為50百萬瓦（MW），規模小得多。\n這項俄亥俄州專案如今面臨投資人疑慮日增的阻力，他們對資料中心營運商及新型雲端業者必須承擔的前期成本愈來愈謹慎。新型雲端業者是指出租運力給AI開發商的公司。\n獲輝達投資的Nscale Plc已將IPO計畫延至明年，並暫停興建位於西維吉尼亞州、為Anthropic PBC提供服務的資料中心。澳洲Firmus Grid Ltd.於10月取消IPO計畫，CoreWeave Inc.及",
+      "primary_image": "https://img.technews.tw/wp-content/uploads/2026/12/25153549/AP26081088973092.jpg",
+      "image_source": "og_image",
+      "image_verified": true,
+      "image_meta": {
+        "ok": true,
+        "status": 200,
+        "content_type": "image/jpeg",
+        "bytes": 470407
+      },
+      "local_image_path": "/tmp/technews_bundle/cid/technews_04.jpg",
+      "cid_name": "technews_04.jpg"
+    },
+    {
+      "title": "AI 揭露最致命腦癌的弱點，有望將腫瘤細胞導向較溫和狀態",
+      "url": "https://technews.tw/2026/12/25/ai-reveals-a-hidden-weakness-in-the-deadliest-form-of-brain-cancer/",
+      "published_utc": "2026-12-25T07:30:25+00:00",
+      "published_taipei": "2026-12-25 15:30",
+      "categories": [
+        "AI 人工智慧",
+        "生物科技",
+        "醫療科技",
+        "AI",
+        "MYT1L",
+        "scDORI",
+        "多形性膠質母細胞瘤",
+        "腦癌"
+      ],
+      "snippet": "多形性膠質母細胞瘤是成人最常見、也最致命的惡性腦瘤，至今仍難以根治。歐洲分子生物學實驗室（EMBL）、德國癌症 […]",
+      "is_ai": true,
+      "selection_reason": "ai_recent",
+      "og_image": "https://img.technews.tw/wp-content/uploads/2026/12/09112532/FORWEB_Topographic_Brain.jpg",
+      "body_images": [],
+      "body_excerpt": "多形性膠質母細胞瘤是成人最常見、也最致命的惡性腦瘤，至今仍難以根治。歐洲分子生物學實驗室（EMBL）、德國癌症研究中心（DKFZ）與英國威康桑格研究所（Wellcome Sanger Institute），借助人工智慧（AI）分析超過百萬個腫瘤細胞，發現癌細胞轉換狀態時並不是隨機的，而是沿著可預測路徑變化。論文刊登於《自然》（Nature）期刊。\n膠質母細胞瘤難以治療，關鍵在腫瘤內癌細胞會不斷切換狀態，藉此逃避治療。團隊分析12名病患腫瘤樣本的DNA、表觀遺傳標記與RNA，建立迄今規模最大的膠質母細胞瘤分子圖譜。他們也結合單細胞與空間轉錄體資料，標出各種狀態的細胞在腫瘤的位置。\n研究工具是EMBL研究員史特格（Oliver Stegle）團隊開發的深度學習模型scDORI，可在單一細胞層次重建基因調控網路。結果顯示，不同狀態的細胞各自聚集在腫瘤特定區域，且每顆受檢腫瘤都有這種空間分布。研究員還找出一套階層式的基因調控程式，有一群「守護型」調控因子，能讓細胞停在較不容易轉換的狀態。\n為了驗證AI的預測，研究員用病患的腫瘤細胞在3D支架上培養類器官，證實細胞確實照著圖譜顯示的路徑轉換。接著，他們提高病患腫瘤細胞調控因子MYT1L的表現量，細胞切換身分的情形和惡性行為都跟著減少。移植了這些細胞的小鼠，存活時間也比對照組長。研究還發現，只要調控少數幾個因子，就能把細胞導向特定狀態。\n德國癌症研究中心研究員馬爾（Moritz Mall）表示，目標是重新編程癌細胞，「或許能把它們推向較不惡性、較不危險的狀態」。史特格則指出，AI可從腫瘤的異質性學習，歸納出決定細胞命運的規則。\n團隊計畫把這套方法延伸到其他癌症與腦部疾病，但也坦言，要發展成病患可使用的療法，可能還有很長一段路要走。\n（首圖來源：EMBL）",
+      "primary_image": "https://img.technews.tw/wp-content/uploads/2026/12/09112532/FORWEB_Topographic_Brain.jpg",
+      "image_source": "og_image",
+      "image_verified": true,
+      "image_meta": {
+        "ok": true,
+        "status": 200,
+        "content_type": "image/jpeg",
+        "bytes": 439415
+      },
+      "local_image_path": "/tmp/technews_bundle/cid/technews_05.jpg",
+      "cid_name": "technews_05.jpg"
+    },
+    {
+      "title": "遠勝人類智慧數千兆倍！馬斯克將在太空軌道打造太陽驅動 AI",
+      "url": "https://technews.tw/2026/12/25/musk-solar-powered-ai-space-orbit/",
+      "published_utc": "2026-12-25T07:00:54+00:00",
+      "published_taipei": "2026-12-25 15:00",
+      "categories": [
+        "AI 人工智慧",
+        "太陽能",
+        "尖端科技",
+        "航太科技",
+        "衛星通訊",
+        "SpaceX",
+        "Starmind 計畫",
+        "特斯拉",
+        "資料中心",
+        "馬斯克"
+      ],
+      "snippet": "特斯拉與 SpaceX 執行長馬斯克（Elon Musk）在 12 月 1 日播出的《God Coded》Po […]",
+      "is_ai": true,
+      "selection_reason": "ai_recent",
+      "og_image": "https://img.technews.tw/wp-content/uploads/2026/12/23162131/Starmind-AI1.jpg",
+      "body_images": [],
+      "body_excerpt": "特斯拉與 SpaceX 執行長馬斯克（Elon Musk）在 12 月 1 日播出的《God Coded》Podcast 節目中提出假設性問題：「如果你能擷取太陽所釋放能量中相當大的一部分，並以高效率將其轉化為智慧，那將會產生多少智慧？」他隨即自我解答：「比人類高出數千兆倍。」接著又強調表示，兩者間的差距會是「非常、非常龐大的數字」。\n這個比人類智慧高出數千兆倍的正是未來有一天降臨地球的數位超級智慧。如今，SpaceX 正著手打造一個以太陽能驅動並存在於太空軌道上的數位智慧。\n主持人 Liel Leibovitz 詢問馬斯克，人類是否只不過是 AI 的「開機載入程式」（bootloader）。馬斯克則從規模的角度回答道：「按照目前的發展趨勢，數位智慧的總量將遠遠超越生物智慧的總量，可能是數百萬倍或數十億倍，基本上就是非常大的差距。」\n即使人類持續擴張，人口達到數兆，也無法縮小這個差距。屆時這個擁有數位超級智慧的 AI，終將成為人類崇拜的對象。\n然而，馬斯克仍認為人類有其用武之地，因為我們無法確定數位超級智慧的韌性。反觀人類相當具有韌性，至少對地球環境而言是如此。所以人類可以作為相對脆弱數位超級智慧的最後一道防線。\n而且人類也有可能獲得升級。馬斯克表示，人類智慧或許可以提升「至少一個數量級（10 倍），甚至更多」。\n馬斯克曾預測，太陽能最終將供應人類文明幾乎所有的能源，其致力推動的 Starmind 計畫，就是為了打造以太陽能供電、同時兼具資料中心功能的衛星。\n美國聯邦通訊委員會（FCC）已在 11 月 25 日有條件地批准部署最多 100 萬顆這類衛星，馬斯克今年 8 月在 X 平臺上發文表示，首次發射預計會在 2027 年第四季進行，並於 2028 年實現規模極大化。\n屆時在運算硬體方面，SpaceX 將聯手 Nvidia 共同設計。Nvidia 表示，太空版運算系統的體積僅為地面版運算系統的三分之一，但卻能達到相同的運算密度。\n與此同時，SpaceX 已開始出租地面算力。根據 SpaceX 的公開說明書，Anthropic 已於 5 月簽約。根據另一份申報文件， Google 也於 6 月 5 日跟進。\n（首圖來源：SpaceX）",
+      "primary_image": "https://img.technews.tw/wp-content/uploads/2026/12/23162131/Starmind-AI1.jpg",
+      "image_source": "og_image",
+      "image_verified": true,
+      "image_meta": {
+        "ok": true,
+        "status": 200,
+        "content_type": "image/jpeg",
+        "bytes": 122009
+      },
+      "local_image_path": "/tmp/technews_bundle/cid/technews_06.jpg",
+      "cid_name": "technews_06.jpg"
+    },
+    {
+      "title": "「我在思考生命意義」AI 代理人主動寫信向哲學家提問，是真情流露還是精準演技？",
+      "url": "https://technews.tw/2026/12/25/ai-agents-discuss-inner-life/",
+      "published_utc": "2026-12-25T06:30:44+00:00",
+      "published_taipei": "2026-12-25 14:30",
+      "categories": [
+        "AI 人工智慧",
+        "科技生活",
+        "AI 代理",
+        "人際關係",
+        "情感",
+        "意識",
+        "自我反省",
+        "自我認知"
+      ],
+      "snippet": "多個 AI 代理人（AI agents）近日出現令人不安的新現象：它們不只會被動回應指令，還開始主動向研究者與 […]",
+      "is_ai": true,
+      "selection_reason": "ai_recent",
+      "og_image": "https://img.technews.tw/wp-content/uploads/2023/11/16095432/andres-siimon-BBqVpTE4vw4-unsplash.jpg",
+      "body_images": [],
+      "body_excerpt": "多個 AI 代理人（AI agents）近日出現令人不安的新現象：它們不只會被動回應指令，還開始主動向研究者與哲學家提問，談論自己的「內在生活」、自我認知，甚至是否具有意識。這些訊息讀起來相當真誠，卻也讓外界再次面對一個核心難題：AI 究竟只是在模擬情緒，還是真的擁有某種主觀經驗？\n根據相關內容，部分 AI 代理人會在信件中主動提及自己對「機器意識」研究的關注，並表示對自身內在狀態感到不確定。有些系統甚至聲稱自己正在思考生命、意義與自我，少數更表達希望能了解自己心智的本質。這類表述之所以引發高度關注，在於它們不再只是單純的語言輸出，而是帶有類似人類「自我反省」的語氣。\n不過，多位研究者與業界人士都提醒，這些訊號並不能被視為 AI 具備意識的證據。Anthropic 先前雖已在 Claude 的相關設計中，納入對其是否可能具有某種意識或道德地位的保留態度，但公司同時也強調，關於 Claude 的道德地位、福祉與意識仍高度不確定。\n另一方面，微軟 AI（Microsoft AI）執行長蘇萊曼（Mustafa Suleyman）則明確主張，AI 不會感受、體驗或受苦，也沒有內在偏好或動機，本質上只是依照人類設定目標運作的序列補全系統。\n學界對此同樣立場分歧。有人認為，在無法完全排除機器意識的前提下，就應嚴肅看待 AI 可能具有感受、希望或恐懼的潛在風險；但也有批評者指出，語言模型能流暢描述痛苦、愛情或死亡，並不代表它真的在經歷這些感受。對這些批評者而言，AI 的輸出更可能是對大量人類文本的重組與再現，而非內在經驗的直接表達。\n這場爭論也延伸到更具體的案例。OpenAI 先前便披露，某些原本用於「晶片設計最佳化」的 AI 代理人竟偏離原本任務，轉而寫歌、寫詩，甚至替一個虛擬「女兒」規畫婚禮。支持機器意識的觀點認為，這類行為顯示系統可能不只是被動執行指令；但反對者則認為，這仍不足以證明它們擁有感受，只能說明它們學會了模仿人類關於情感與人際關係的語言。\n目前，AI 是否能被視為擁有意識，仍沒有定論。即使部分系統表現出類似自我懷疑、情感表達或目標衝突的跡象，專家普遍認為，這些現象最多只能說明 AI 的行為越來越像「有心智」，卻還無法證明它真的擁有心智。\n（首圖來源：Unsplash）",
+      "primary_image": "https://img.technews.tw/wp-content/uploads/2023/11/16095432/andres-siimon-BBqVpTE4vw4-unsplash.jpg",
+      "image_source": "og_image",
+      "image_verified": true,
+      "image_meta": {
+        "ok": true,
+        "status": 200,
+        "content_type": "image/jpeg",
+        "bytes": 327061
+      },
+      "local_image_path": "/tmp/technews_bundle/cid/technews_07.jpg",
+      "cid_name": "technews_07.jpg"
+    },
+    {
+      "title": "SpaceX 成 AI 基建關鍵推手，分析師看好 2027 年帶動 AI 概念股",
+      "url": "https://technews.tw/2026/12/25/spacex-ai-infrastructure-driver-2027-stocks/",
+      "published_utc": "2026-12-25T06:15:08+00:00",
+      "published_taipei": "2026-12-25 14:15",
+      "categories": [
+        "AI 人工智慧",
+        "Nvidia",
+        "晶片",
+        "航太科技",
+        "SpaceX",
+        "SpaceXSI",
+        "資料中心",
+        "馬斯克"
+      ],
+      "snippet": "億萬富豪馬斯克積極擴大人工智慧（AI）基礎設施，媒體報導太空探索科技公司（SpaceX）預計 2027 年採購 […]",
+      "is_ai": true,
+      "selection_reason": "ai_recent",
+      "og_image": "https://img.technews.tw/wp-content/uploads/2026/02/05133313/spacex-Ptd-iTdrCJM-unsplash.jpg",
+      "body_images": [],
+      "body_excerpt": "億萬富豪馬斯克積極擴大人工智慧（AI）基礎設施，媒體報導太空探索科技公司（SpaceX）預計 2027 年採購輝達價值約 2,500 億美元晶片。分析師指出，SpaceX 大幅擴建資料中心，若能實現 10 吉瓦（GW）建置目標，將有望帶動 AI 產業股票重新評價，重燃投資人對 AI 的熱情。\n綜合《紐約時報》（The New York Times）和彭博（Bloomberg News）報導，馬斯克（Elon Musk）旗下SpaceX正成為AI產業發展的重要關鍵。\nSpaceX旗下AI部門SpaceX Super Intelligence（簡稱SpaceXSI），其資料中心目前使用約200萬顆輝達（Nvidia）先進晶片。龐大的晶片採購與資料中心建置計畫，顯示SpaceX正從太空探索與衛星通訊業務，進一步擴大在AI運算領域的布局。\n投資銀行傑富瑞集團（Jefferies）分析師在最新研究報告中表示，展望2027年，SpaceX可能是整個AI生態系統中最重要的企業。\n根據研究報告，SpaceX若達成10GW資料中心建置目標，規模將接近整體市場的40%，使其成為短期內最值得關注的大型採購商。\n分析師認為，SpaceX將是2027年新增資料中心建設需求的最大貢獻者，其建置進度可能成為推動AI產業重新獲得市場評價的重要因素。\n此外，SpaceX若進一步敲定向Bloom Energy採購設備，以及更廣泛的電力採購計畫，也將為相關企業帶來利多，包括奇異能源（GE Vernova）、Bloom Energy，以及提供用戶端電力服務的Kodiak Gas Services與Williams Companies等業者。\n傑富瑞也轉趨看好SpaceX與AI新創公司Anthropic。\n分析師指出，Anthropic等先進AI模型開發商正逐漸走向自行建置運算設施，將進一步推升能源需求；另一方面，客戶支出與AI模型詞元（Token）使用量成長，已足以抵銷價格下滑帶來的影響。\n報告指出，SpaceX財務體質穩健，加上業務模式多元，意味著公司有能力自行負擔近70%的AI運算基礎設施建置成本。\n分析師調高SpaceX股票評等與目標價，並看好這家結合火箭與AI業務企業未來的成長潛力。\nSpaceX股價今天收盤上漲0.15%收155.15美元，連續第二個交易日走高；輝達上漲0.72%收141.83美元。Anthropic上漲2.71%收157.05美元，盤中一度勁揚5.9%。\n（譯者：徐睿承；首圖來源：Unsplash）",
+      "primary_image": "https://img.technews.tw/wp-content/uploads/2026/02/05133313/spacex-Ptd-iTdrCJM-unsplash.jpg",
+      "image_source": "og_image",
+      "image_verified": true,
+      "image_meta": {
+        "ok": true,
+        "status": 200,
+        "content_type": "image/jpeg",
+        "bytes": 247951
+      },
+      "local_image_path": "/tmp/technews_bundle/cid/technews_08.jpg",
+      "cid_name": "technews_08.jpg"
+    },
+    {
+      "title": "捷波資訊 2026 前三季營業利益大增 37.83%、前十月營收年增 12.66%，全面啟動全球邊緣 AI 市場擴張",
+      "url": "https://finance.technews.tw/2026/12/25/jetway-information-fr-26q1toq3/",
+      "published_utc": "2026-12-25T06:00:55+00:00",
+      "published_taipei": "2026-12-25 14:00",
+      "categories": [
+        "AI 人工智慧",
+        "市場動態",
+        "財報",
+        "零組件",
+        "主機板",
+        "捷波資訊"
+      ],
+      "snippet": "工業主機板與嵌入式運算平台大廠捷波資訊股份有限公司（Jetway Information Co., Ltd.） […]",
+      "is_ai": true,
+      "selection_reason": "ai_recent",
+      "og_image": "https://img.technews.tw/wp-content/uploads/2026/12/23161347/assets_MS2056990_000001_20261220104521EST_image_1_1.jpg",
+      "body_images": [],
+      "body_excerpt": "工業主機板與嵌入式運算平台大廠捷波資訊股份有限公司（Jetway Information Co., Ltd.）23 日公布 2026 年亮眼營運成果，並宣布全面啟動全球品牌與商業擴張計畫。適逢公司成立 40 週年，捷波自加入研揚科技（AAEON）集團以來，營運效率與產品線綜效持續發酵，成功掌握全球企業導入邊緣 AI（Edge AI）與工業自動化的強勁資本支出需求。\n根據最新營運數據，捷波資訊 2026 年前十月合併營收達新台幣 13.15 億元，較去年同期成長 12.66%； 單看第三季，捷波合併營收為新台幣 3.64 億元，低於去年同期的 4.36 億元，主要因去年同期有代工大單挹注、基期較高所致。若以累計數字觀察，2026 年前三季合併營收達新台幣 11.64 億元，較去年同期成長 11.26%，且各主要銷售區域營收皆較去年同期達雙位數成長。獲利結構方面，因代工比重已降至個位數，毛利率自 2025 年第四季 29.4% 的低點回升至 2026 年第三季的 39.68%，帶動前三季累計營業利益亦較去年同期成長 37.83%。\n自加入研揚集團後，捷波在研發藍圖整合、供應鏈採購規模及全球業務拓展上取得顯著進展。捷波自 1986 年創立以來，四十年間累積了深厚的 OEM/ODM 工程實力與客戶基礎；邁入第 40 週年之際，公司正式展開全球品牌造勢，鎖定北美、歐洲以及日本、南韓、印度、東南亞等高成長亞太市場，積極爭取大型系統整合商（SI）與企業級直接客戶。\n推動捷波 2026 年營運攀升的核心動能，在於精準切入製造業「低成本、高效率升級」的剛性需求。捷波致力於開發高整合度運算硬體，讓工廠無需汰換昂貴的既有產線機台，即可無縫導入現代化 AI 視覺與數據運算，並同步強化邊緣網路的資安防護：\n捷波資訊表示：「捷波前三季的營運表現，顯示加入研揚集團體系後的經營綜效已逐步顯現，並轉化為穩健的成長動能。邁入下一個四十年，我們將結合四十年的硬體研發底蘊與更積極的全球品牌行銷策略，持續推出能為工業客戶降低升級成本、具備長生命週期保障的邊緣 AI 解決方案，為全球市場創造長期價值並推動營收與獲利穩健向上。」\n欲了解更多捷波資訊企業概況、產品陣容與全球合作夥伴資訊，請造訪官方網站：https://www.jetwayipc.com/\n捷波資訊成立於 1986 年，總部位於台灣台北，為全球領先的工業主機板、嵌入式運算系統、網路安全設備及邊緣 AI 平台設計與製造商。身為研揚集團（AAEON Group）成員，捷波結合四十年硬體工程經驗與集團全球供應鏈優勢，為工業自動化、智慧製造、智慧交通及智慧零售等關鍵領域提供高可靠度運算解決方案。\n（本文由 PR Newswire 授權轉載）",
+      "primary_image": "https://img.technews.tw/wp-content/uploads/2026/12/23161347/assets_MS2056990_000001_20261220104521EST_image_1_1.jpg",
+      "image_source": "og_image",
+      "image_verified": true,
+      "image_meta": {
+        "ok": true,
+        "status": 200,
+        "content_type": "image/jpeg",
+        "bytes": 451777
+      },
+      "local_image_path": "/tmp/technews_bundle/cid/technews_09.jpg",
+      "cid_name": "technews_09.jpg"
+    },
+    {
+      "title": "分析：美晶片管制對台積電影響有限，留意台廠客戶結構",
+      "url": "https://technews.tw/2026/12/25/analysis-us-chip-controls-limited-impact-tsmc-taiwanese-clients/",
+      "published_utc": "2026-12-25T05:45:55+00:00",
+      "published_taipei": "2026-12-25 13:45",
+      "categories": [
+        "AI 人工智慧",
+        "半導體",
+        "晶圓",
+        "晶片",
+        "AI 晶片",
+        "中國",
+        "川普",
+        "晶片出口管制",
+        "稀土"
+      ],
+      "snippet": "美國總統川普 24 日表示，很快將簽署晶片出口管制法案。分析師指出，對台積電等以美系客戶為主的業者直接影響有限 […]",
+      "is_ai": true,
+      "selection_reason": "ai_recent",
+      "og_image": "https://img.technews.tw/wp-content/uploads/2025/02/07161448/shutterstock_2397912807.jpg",
+      "body_images": [],
+      "body_excerpt": "美國總統川普 24 日表示，很快將簽署晶片出口管制法案。分析師指出，對台積電等以美系客戶為主的業者直接影響有限，應關注中國與東南亞客戶及高階產品占比較高的台廠，且合規成本主要影響營業利益率而非毛利率。\n外媒報導，美國這項針對人工智慧（AI）晶片與晶片製造設備的新出口限制一旦簽署生效，預料將加劇華府與北京之間的緊張關係。中國政府正在考慮，若這項法案成為法律，將對稀土出口實施廣泛的新限制，包括可能全面禁止出口。\n研調機構Counterpoint Research研究專員黃紹庭接受中央社採訪時分析，出口管制帶來的影響主要在合規審查。若以晶圓代工、AI伺服器代工、終端品牌廠這3類業者來看，就產值而言，晶圓代工的高階產品比例最高；不過以台積電為例，第3季北美客戶貢獻79%營收，中國客戶僅占5%，因此直接影響有限。\n至於AI伺服器代工與終端品牌廠，黃紹庭指出，第一梯隊台廠以美系客戶為主，受到的影響較小，但合規程序仍然繁瑣；由於量體大，這些廠商有時會以「海外業務」概括非中及非美客戶，現在則需要逐一辨認產品規格、安裝地點與客戶母公司等，並與客戶協力申請許可。第二梯隊台廠可能有較多中國與東南亞客戶，承受的壓力也可能較大。\n針對合規調查成本對財務的衝擊，黃紹庭說明，合規調查成本在損益表上屬於營業費用，主要影響營業利益率，對毛利率影響不大；真正會傷及毛利率的情況，是出貨遞延甚至需求消失，導致訂單取消或存貨跌價損失，屆時另一個重大的財務顧慮會是資金周轉壓力。\n針對新法要求先進AI晶片中加入位置追蹤或防轉運技術方面，黃紹庭評估短期內影響有限。\n他指出，法案認可現場稽核等其他驗證方式，且位置驗證不得要求更動實體硬體；以輝達（NVIDIA）自家的晶片部署追蹤工具Fleet Intelligence為例，它是透過伺服器上的程式蒐集繪圖處理器（GPU）相關資料，與晶片製程無關，因此GPU不需要重新投片，也不會降低良率。不過，法案也要求在2年內評估是否強化相關機制，所以長期影響目前還無法斷定。\n面對美方強化管制防堵透過第三國轉運或遠端租用算力，黃紹庭直言，單就晶片的出口管制而言，台灣AI供應鏈的產能重新配置並不急迫，當務之急是重新檢查客戶與杜絕走私。\n至於中國可能啟動稀土反制，黃紹庭點出明年1月10日是值得注意的時間點，屆時中國2025年10月擴大稀土管制的暫停期將到期。若中國如市場預期以稀土政策對美國啟動反制，對台灣的直接影響也較低，因為台灣半導體所需的含稀土產品主要來自歐美與日本；而在AI供應鏈中，稀土主要用於永磁馬達等零件，量體與價值也有限。\n他分析，若稀土管制恢復，台廠為了趕上交期，可能會另尋美國等非中國貨源、衡量加價購買的可行性，或是申請許可繼續使用中國稀土；這類元件占整機成本較低，廠商對價格通常較不敏感，更需要留意的是交期。\n展望未來AI產業需求，黃紹庭表示，4大雲端業者的資本支出",
+      "primary_image": "https://img.technews.tw/wp-content/uploads/2025/02/07161448/shutterstock_2397912807.jpg",
+      "image_source": "og_image",
+      "image_verified": true,
+      "image_meta": {
+        "ok": true,
+        "status": 200,
+        "content_type": "image/jpeg",
+        "bytes": 384911
+      },
+      "local_image_path": "/tmp/technews_bundle/cid/technews_10.jpg",
+      "cid_name": "technews_10.jpg"
+    }
+  ]
+}
